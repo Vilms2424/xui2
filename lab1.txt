@@ -3,3 +3,9 @@ Commit 1 in master
 Commit 2 in master
 Commit 3 in master
 
+Commit 1 in branche1
+Commit 2 in branche1
+
+Commit 1 in branche2
+Commit 2 in branche2
+Commit 3 in branche2
